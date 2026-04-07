@@ -267,6 +267,7 @@ of over 43,000 Chinese criminal judgements.
     **Language**: English  **Country**: European
 
 ## Websites
+- [RemoteOpenClaw](https://remoteopenclaw.com) - Open marketplace for AI skills and personas built on OpenClaw
 - https://flk.npc.gov.cn/ all Chinese laws and regulations.
 
 - https://wenshu.court.gov.cn/ judicial documents in China.
