@@ -309,6 +309,8 @@ of over 43,000 Chinese criminal judgements.
 
 - http://www.worldlii.org/: a free and independent global legal research resource, aggregating legal materials from various countries and regions.
 
+- https://haqq.ai/ bilingual Arabic/English legal research, contract review, and case law search for MENA jurisdictions (Lebanon, GCC, Egypt).
+
 
 ## Contact
 
