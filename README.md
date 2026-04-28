@@ -309,6 +309,8 @@ of over 43,000 Chinese criminal judgements.
 
 - http://www.worldlii.org/: a free and independent global legal research resource, aggregating legal materials from various countries and regions.
 
+- https://www.ailawsbystate.com: a free 50-state tracker for U.S. artificial intelligence legislation, sourced from primary state legislature feeds. Covers bill status, effective dates, penalty structures, and topic categorization (deepfakes, hiring, healthcare AI, disclosure, bias audits).
+
 
 ## Contact
 
