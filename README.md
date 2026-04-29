@@ -267,6 +267,8 @@ of over 43,000 Chinese criminal judgements.
     **Language**: English  **Country**: European
 
 ## Websites
+- https://avukatistan.com/ a Turkey-focused legal research and lawyer discovery platform with case law, legislation, legal questions, and practitioner profiles.
+
 - https://flk.npc.gov.cn/ all Chinese laws and regulations.
 
 - https://wenshu.court.gov.cn/ judicial documents in China.
