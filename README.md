@@ -266,6 +266,11 @@ of over 43,000 Chinese criminal judgements.
 
     **Language**: English  **Country**: European
 
+- **Contract Review Eval Harness**: An offline, deterministic evaluation harness for AI contract review. It scores model output against hand-authored expected answer sets and reports clause precision and recall, risk-flag accuracy, citation grounding, and unsupported-citation counts over synthetic NDA, SaaS and GDPR data-processing agreements.
+    [Link](https://github.com/sebastianfoerste/contract-review-eval-harness)
+
+    **Language**: English  **Country**: European
+
 ## Websites
 - https://flk.npc.gov.cn/ all Chinese laws and regulations.
 
