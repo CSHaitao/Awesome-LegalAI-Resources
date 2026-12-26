@@ -293,6 +293,8 @@ of over 43,000 Chinese criminal judgements.
 
 - https://www.justia.com/: provides access to a wide range of legal information, including cases, statutes, regulations, and legal articles. Covers both U.S. federal and state laws.
 
+- https://iptorch.com/: mechanical patent prior-art search, element-by-element claim charts, and a free remote MCP server for patent search and citation lookup.
+
 - https://www.findlaw.com/: offers legal resources and information, including cases, statutes, regulations, and legal news. Covers U.S. federal and state laws.
 
 - https://www.courtlistener.com/: a free legal research platform that provides access to U.S. federal and state court cases, along with other legal documents and opinions.
